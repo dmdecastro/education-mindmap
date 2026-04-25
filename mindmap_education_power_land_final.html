@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education · Power · Land — Final Mind Map</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f9f8f5;
+    color: #1a1a18;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 16px 52px;
+  }
+  h1 { font-size: 15px; font-weight: 500; letter-spacing: 0.09em; text-transform: uppercase; color: #888780; margin-bottom: 6px; text-align: center; }
+  .subtitle { font-size: 13px; color: #aaa9a1; margin-bottom: 30px; text-align: center; font-style: italic; }
+  svg { width: 100%; max-width: 860px; height: auto; display: block; }
+  .node-group { cursor: pointer; }
+  .node-group:hover .node-ellipse { opacity: 0.80; }
+  .tooltip {
+    position: fixed;
+    background: #ffffff;
+    border: 1px solid #d3d1c7;
+    border-radius: 12px;
+    padding: 13px 17px;
+    max-width: 290px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: #1a1a18;
+    box-shadow: 0 6px 26px rgba(0,0,0,0.10);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.16s ease;
+    z-index: 999;
+  }
+  .tooltip.show { opacity: 1; }
+  .tip-label { font-weight: 600; font-size: 10px; letter-spacing: 0.07em; text-transform: uppercase; color: #888780; margin-bottom: 7px; }
+  .tip-quote { font-style: italic; color: #2c2c2a; margin-bottom: 9px; line-height: 1.62; }
+  .tip-note { font-size: 11.5px; color: #73726c; line-height: 1.55; border-top: 1px solid #eeeee8; padding-top: 8px; }
+  .pulse { animation: pulse 3.5s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{ opacity: 0.11 } 50%{ opacity: 0.20 } }
+  .hint { margin-top: 20px; font-size: 12px; color: #aaa9a1; font-style: italic; text-align: center; }
+</style>
+</head>
+<body>
+
+<h1>Education · Power · Land</h1>
+<p class="subtitle">What if the crack never fully closes? — a final-for-now weaving of nine tendrils</p>
+
+<div class="tooltip" id="tip">
+  <div class="tip-label" id="tip-label"></div>
+  <div class="tip-quote" id="tip-quote"></div>
+  <div class="tip-note" id="tip-note"></div>
+</div>
+
+<svg viewBox="0 0 820 980" role="img" id="mindmap" xmlns="http://www.w3.org/2000/svg">
+<title>Mind map: Education, Power, Land — nine tendrils</title>
+<desc>An organic mind map connecting nine course tendrils around the central themes of education, power, and land.</desc>
+
+<!-- background blobs -->
+<ellipse class="pulse" cx="185" cy="385" rx="185" ry="235" fill="#9FE1CB" opacity="0.11"/>
+<ellipse class="pulse" cx="410" cy="820" rx="310" ry="115" fill="#CECBF6" opacity="0.11" style="animation-delay:1.2s"/>
+<ellipse class="pulse" cx="638" cy="385" rx="185" ry="235" fill="#FAC775" opacity="0.11" style="animation-delay:2.1s"/>
+
+<!-- cluster labels -->
+<text x="120" y="48" text-anchor="middle" font-size="11" letter-spacing="2.2" fill="#b4b2a9" font-family="-apple-system,sans-serif" font-weight="500">COURSE TEXTS</text>
+<text x="410" y="958" text-anchor="middle" font-size="11" letter-spacing="2.2" fill="#b4b2a9" font-family="-apple-system,sans-serif" font-weight="500">MY OWN WORK</text>
+<text x="700" y="48" text-anchor="middle" font-size="11" letter-spacing="2.2" fill="#b4b2a9" font-family="-apple-system,sans-serif" font-weight="500">OUTSIDE RESOURCES</text>
+
+<!-- center -->
+<ellipse cx="410" cy="478" rx="104" ry="62" fill="#1D9E75" opacity="0.10" stroke="#0F6E56" stroke-width="1.7" stroke-dasharray="5 3"/>
+<text x="410" y="467" text-anchor="middle" font-size="16" font-weight="500" fill="#085041" font-family="-apple-system,sans-serif">education</text>
+<text x="410" y="491" text-anchor="middle" font-size="16" font-weight="500" fill="#085041" font-family="-apple-system,sans-serif">power · land</text>
+
+<!-- central question -->
+<text x="410" y="124" text-anchor="middle" font-size="13" font-style="italic" fill="#b4b2a9" font-family="-apple-system,sans-serif">What if the crack never fully closes?</text>
+<path d="M295 134 Q198 222 198 318" fill="none" stroke="#d3d1c7" stroke-width="0.7" stroke-dasharray="2 6"/>
+<path d="M525 134 Q622 222 622 318" fill="none" stroke="#d3d1c7" stroke-width="0.7" stroke-dasharray="2 6"/>
+
+<!-- stems — green -->
+<path d="M312 450 Q226 354 152 264" fill="none" stroke="#5DCAA5" stroke-width="1.4" opacity="0.55"/>
+<path d="M306 478 Q204 478 122 478" fill="none" stroke="#5DCAA5" stroke-width="1.4" opacity="0.55"/>
+<path d="M316 508 Q236 568 158 622" fill="none" stroke="#5DCAA5" stroke-width="1.4" opacity="0.55"/>
+
+<!-- stems — purple -->
+<path d="M374 534 Q296 658 158 808" fill="none" stroke="#AFA9EC" stroke-width="1.4" opacity="0.55"/>
+<path d="M410 538 Q410 668 410 808" fill="none" stroke="#AFA9EC" stroke-width="1.4" opacity="0.55"/>
+<path d="M448 534 Q526 658 664 808" fill="none" stroke="#AFA9EC" stroke-width="1.4" opacity="0.55"/>
+
+<!-- stems — amber -->
+<path d="M510 450 Q596 352 668 262" fill="none" stroke="#EF9F27" stroke-width="1.4" opacity="0.55"/>
+<path d="M514 478 Q616 478 698 478" fill="none" stroke="#EF9F27" stroke-width="1.4" opacity="0.55"/>
+<path d="M506 508 Q588 568 664 622" fill="none" stroke="#EF9F27" stroke-width="1.4" opacity="0.55"/>
+
+<!-- cross-cluster threads -->
+<path d="M118 370 Q74 432 118 476" fill="none" stroke="#d3d1c7" stroke-width="0.9" stroke-dasharray="3 4"/>
+<path d="M226 384 Q410 218 594 384" fill="none" stroke="#d3d1c7" stroke-width="0.9" stroke-dasharray="3 4"/>
+<path d="M264 252 Q410 156 558 252" fill="none" stroke="#d3d1c7" stroke-width="0.9" stroke-dasharray="3 4"/>
+<path d="M224 396 Q410 564 616 490" fill="none" stroke="#d3d1c7" stroke-width="0.8" stroke-dasharray="3 4"/>
+<path d="M222 478 Q298 614 296 810" fill="none" stroke="#d3d1c7" stroke-width="0.8" stroke-dasharray="3 4"/>
+<path d="M596 252 Q546 530 286 810" fill="none" stroke="#d3d1c7" stroke-width="0.7" stroke-dasharray="2 5"/>
+
+<!-- ===== GREEN NODES ===== -->
+<g class="node-group" id="n1">
+  <ellipse class="node-ellipse" cx="126" cy="248" rx="118" ry="40" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.1"/>
+  <text x="126" y="242" text-anchor="middle" font-size="13" font-weight="600" fill="#085041" font-family="-apple-system,sans-serif">Tuck &amp; Yang (2012)</text>
+  <text x="126" y="260" text-anchor="middle" font-size="11" fill="#0F6E56" font-family="-apple-system,sans-serif">settler moves to innocence</text>
+</g>
+
+<g class="node-group" id="n2">
+  <ellipse class="node-ellipse" cx="104" cy="478" rx="114" ry="38" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.1"/>
+  <text x="104" y="472" text-anchor="middle" font-size="13" font-weight="600" fill="#085041" font-family="-apple-system,sans-serif">Freire (1970)</text>
+  <text x="104" y="490" text-anchor="middle" font-size="11" fill="#0F6E56" font-family="-apple-system,sans-serif">banking vs. problem-posing</text>
+</g>
+
+<g class="node-group" id="n3">
+  <ellipse class="node-ellipse" cx="126" cy="622" rx="118" ry="40" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.1"/>
+  <text x="126" y="616" text-anchor="middle" font-size="13" font-weight="600" fill="#085041" font-family="-apple-system,sans-serif">Baszile (2022)</text>
+  <text x="126" y="634" text-anchor="middle" font-size="11" fill="#0F6E56" font-family="-apple-system,sans-serif">democracy in the break</text>
+</g>
+
+<!-- ===== PURPLE NODES ===== -->
+<g class="node-group" id="n4">
+  <ellipse class="node-ellipse" cx="146" cy="820" rx="130" ry="38" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+  <text x="146" y="814" text-anchor="middle" font-size="13" font-weight="600" fill="#26215C" font-family="-apple-system,sans-serif">"What If" draft</text>
+  <text x="146" y="832" text-anchor="middle" font-size="11" fill="#534AB7" font-family="-apple-system,sans-serif">right questions, wrong frame</text>
+</g>
+
+<g class="node-group" id="n5">
+  <ellipse class="node-ellipse" cx="410" cy="820" rx="140" ry="38" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+  <text x="410" y="814" text-anchor="middle" font-size="13" font-weight="600" fill="#26215C" font-family="-apple-system,sans-serif">Precious Knowledge</text>
+  <text x="410" y="832" text-anchor="middle" font-size="11" fill="#534AB7" font-family="-apple-system,sans-serif">whose neutrality gets protected?</text>
+</g>
+
+<g class="node-group" id="n6">
+  <ellipse class="node-ellipse" cx="676" cy="820" rx="130" ry="38" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+  <text x="676" y="814" text-anchor="middle" font-size="13" font-weight="600" fill="#26215C" font-family="-apple-system,sans-serif">art + hope roundtable</text>
+  <text x="676" y="832" text-anchor="middle" font-size="11" fill="#534AB7" font-family="-apple-system,sans-serif">refusal to look away</text>
+</g>
+
+<!-- ===== AMBER NODES ===== -->
+<g class="node-group" id="n7">
+  <ellipse class="node-ellipse" cx="694" cy="248" rx="118" ry="40" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.1"/>
+  <text x="694" y="242" text-anchor="middle" font-size="13" font-weight="600" fill="#412402" font-family="-apple-system,sans-serif">Kimmerer (2013)</text>
+  <text x="694" y="260" text-anchor="middle" font-size="11" fill="#854F0B" font-family="-apple-system,sans-serif">reciprocal knowledge + land</text>
+</g>
+
+<g class="node-group" id="n8">
+  <ellipse class="node-ellipse" cx="716" cy="478" rx="114" ry="38" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.1"/>
+  <text x="716" y="472" text-anchor="middle" font-size="13" font-weight="600" fill="#412402" font-family="-apple-system,sans-serif">Hartman (2007)</text>
+  <text x="716" y="490" text-anchor="middle" font-size="11" fill="#854F0B" font-family="-apple-system,sans-serif">afterlife of slavery, unfinished</text>
+</g>
+
+<g class="node-group" id="n9">
+  <ellipse class="node-ellipse" cx="694" cy="622" rx="118" ry="40" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.1"/>
+  <text x="694" y="616" text-anchor="middle" font-size="13" font-weight="600" fill="#412402" font-family="-apple-system,sans-serif">M4BL Platform (2016)</text>
+  <text x="694" y="634" text-anchor="middle" font-size="11" fill="#854F0B" font-family="-apple-system,sans-serif">abolition, not just reform</text>
+</g>
+
+<!-- legend -->
+<g transform="translate(70,912)">
+  <ellipse cx="14" cy="10" rx="13" ry="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.9"/>
+  <text x="32" y="15" font-size="11" fill="#888780" font-family="-apple-system,sans-serif">course text</text>
+  <ellipse cx="138" cy="10" rx="13" ry="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.9"/>
+  <text x="156" y="15" font-size="11" fill="#888780" font-family="-apple-system,sans-serif">my work</text>
+  <ellipse cx="248" cy="10" rx="13" ry="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.9"/>
+  <text x="266" y="15" font-size="11" fill="#888780" font-family="-apple-system,sans-serif">outside resource</text>
+  <line x1="390" y1="10" x2="416" y2="10" stroke="#d3d1c7" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="422" y="15" font-size="11" fill="#888780" font-family="-apple-system,sans-serif">thematic thread</text>
+</g>
+</svg>
+
+<p class="hint">hover over any node to see the quote and connection</p>
+
+<script>
+const tip = document.getElementById('tip');
+const tipLabel = document.getElementById('tip-label');
+const tipQuote = document.getElementById('tip-quote');
+const tipNote = document.getElementById('tip-note');
+
+const data = {
+  n1: {
+    label: 'Tuck & Yang (2012) — course text',
+    quote: '"The front-loading of critical consciousness building can waylay decolonization… until stolen land is relinquished, critical consciousness does not translate into action that disrupts settler colonialism."',
+    note: 'Key concept: settler moves to innocence — strategies that relieve guilt without giving up land or power. Knowing is not the same as doing.'
+  },
+  n2: {
+    label: 'Freire (1970) — course text',
+    quote: '"The more completely [students] accept the passive role imposed on them, the more they tend simply to adapt to the world as it is and to the fragmented view of reality deposited in them."',
+    note: 'Key concept: banking education dehumanizes students. Problem-posing education treats them as co-creators of knowledge — teachers and students learning together.'
+  },
+  n3: {
+    label: 'Baszile (2022) — course text',
+    quote: '"The stories we tell in the/as the curriculum do not simply reflect who we are but more importantly they nevertheless shape who we imagine we can and cannot become."',
+    note: 'Key concept: disremembering — the engineered forgetting that allows structures of white supremacy to reproduce themselves and appear natural.'
+  },
+  n4: {
+    label: '"What If" draft — my work, Module 2',
+    quote: '"What if school actually cared about learning more than attendance? What if school trusted students instead of micromanaging everything?"',
+    note: 'Looking back: I was asking the right questions from inside the wrong frame. All my questions assumed the school as the unit of change — not the system beneath it.'
+  },
+  n5: {
+    label: 'Precious Knowledge reflection — my work',
+    quote: '"Who decides what counts as \'neutral\' or \'objective\' in a classroom, and whose perspective does that neutrality usually protect?"',
+    note: 'MAS was shut down not because it failed, but because it succeeded at the wrong things — making students feel like they existed in their own education.'
+  },
+  n6: {
+    label: 'Art + hope roundtable — my work (includes Gomez-Peña)',
+    quote: '"The job of the artist is to force open the matrix of reality to admit unsuspected possibilities." — Gomez-Peña. From my writing: "Social justice has felt less like a concept and more like repeatedly noticing the gap between what people say they value and what they actually do."',
+    note: 'The version of hope worth holding: not optimism — more like a refusal to look away. Art is one of the only spaces where the gap can just exist and be named.'
+  },
+  n7: {
+    label: 'Kimmerer, Braiding Sweetgrass (2013) — outside resource',
+    quote: '"I wanted readers to understand that Indigenous knowledge and Western science are both powerful ways of knowing, and that by using them together we can imagine a more just and joyful relationship with the Earth."',
+    note: 'Extends Tuck & Yang: if decolonization requires a different relationship to land, Kimmerer offers a detailed account of what that actually looks and feels like in practice.'
+  },
+  n8: {
+    label: 'Hartman, Lose Your Mother (2007) — outside resource',
+    quote: '"Black lives are still imperiled and devalued by a racial calculus and a political arithmetic that was entrenched centuries ago. This is the afterlife of slavery… I, too, am the afterlife of slavery."',
+    note: 'The relation between slavery and the present is open, unfinished. Schools have never been outside this structure — they have been one of its primary mechanisms.'
+  },
+  n9: {
+    label: 'Movement for Black Lives Platform (2016) — outside resource',
+    quote: 'Calls for "a remaking of the current US political system in order to create a real democracy where Black people and all marginalized people can effectively exercise full political power."',
+    note: 'Written outside the academy, in the rhetorical undercommons. It is itself problem-posing education — abolition as construction, not destruction.'
+  }
+};
+
+function showTip(e, id) {
+  const d = data[id];
+  if (!d) return;
+  tipLabel.textContent = d.label;
+  tipQuote.textContent = d.quote;
+  tipNote.textContent = d.note;
+  tip.classList.add('show');
+  moveTip(e);
+}
+function moveTip(e) {
+  const tw = 300;
+  const th = tip.offsetHeight || 150;
+  let x = e.clientX + 16;
+  let y = e.clientY - 14;
+  if (x + tw > window.innerWidth - 8) x = e.clientX - tw - 16;
+  if (y + th > window.innerHeight - 8) y = e.clientY - th - 14;
+  tip.style.left = x + 'px';
+  tip.style.top = y + 'px';
+}
+function hideTip() { tip.classList.remove('show'); }
+
+Object.keys(data).forEach(id => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('mouseenter', e => showTip(e, id));
+  el.addEventListener('mousemove', moveTip);
+  el.addEventListener('mouseleave', hideTip);
+});
+</script>
+</body>
+</html>
